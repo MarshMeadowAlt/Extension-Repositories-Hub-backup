@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Extension-Repositories-Hub](https://github.com/MarshMeadow/Extension-Repositories-Hub)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 ---
 
 # 🌐 Resources
